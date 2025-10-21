@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHS: Post-Production Lab | DI Engineer Portfolio</title>
+    <meta name="description" content="방송기술 DI 엔지니어 포트폴리오 - 전문적인 후반제작 기술과 안정성을 보여주는 사이트">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/typography.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/program-reel.css">
+    <link rel="stylesheet" href="css/tech-stack.css">
+    <link rel="stylesheet" href="css/di-comparison.css">
+    <link rel="stylesheet" href="css/contact-modal.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="nav-logo-text">SHS</span>
+                <span class="nav-logo-subtitle">Post-Production Lab</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#programs" class="nav-link">Programs</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#tech" class="nav-link">Tech Stack</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Header Section -->
+        <section id="home" class="header-section">
+            <div class="header-container">
+                <div class="scope-display">
+                    <div class="scope-grid">
+                        <div class="grid-line horizontal"></div>
+                        <div class="grid-line vertical"></div>
+                        <div class="center-cross"></div>
+                    </div>
+                    <div class="scope-content">
+                        <h1 class="header-name">SHS</h1>
+                        <h2 class="header-title">DI Engineer</h2>
+                        <p class="header-subtitle">Post-Production Specialist</p>
+                        <div class="status-indicators">
+                            <div class="status-indicator online">
+                                <span class="indicator-dot"></span>
+                                <span class="indicator-text">ONLINE</span>
+                            </div>
+                            <div class="status-indicator ready">
+                                <span class="indicator-dot"></span>
+                                <span class="indicator-text">READY</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Program Reel Section -->
+        <section id="programs" class="program-reel-section">
+            <div class="container">
+                <h2 class="section-title">Program Reel</h2>
+                <p class="section-subtitle">Major Broadcast Programs</p>
+                
+                <div class="program-grid" id="program-grid">
+                    <!-- Programs will be dynamically loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack Section -->
+        <section id="tech" class="tech-stack-section">
+            <div class="container">
+                <h2 class="section-title">Tech Stack</h2>
+                <p class="section-subtitle">Professional Tools & Software</p>
+                
+                <div class="tech-tools" id="tech-tools">
+                    <div class="tech-tool" data-tool="premiere">
+                        <div class="tool-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="tool-name">Premiere Pro</h3>
+                        <p class="tool-description">Video Editing</p>
+                    </div>
+                    
+                    <div class="tech-tool" data-tool="aftereffects">
+                        <div class="tool-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3 class="tool-name">After Effects</h3>
+                        <p class="tool-description">Motion Graphics</p>
+                    </div>
+                    
+                    <div class="tech-tool" data-tool="davinci">
+                        <div class="tool-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="tool-name">DaVinci Resolve</h3>
+                        <p class="tool-description">Color Grading</p>
+                    </div>
+                </div>
+                
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="premiere">Premiere Pro</button>
+                    <button class="filter-btn" data-filter="aftereffects">After Effects</button>
+                    <button class="filter-btn" data-filter="davinci">DaVinci Resolve</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <h2 class="section-title">Portfolio</h2>
+                <p class="section-subtitle">DI Before & After</p>
+                
+                <div class="portfolio-grid" id="portfolio-grid">
+                    <!-- Portfolio items will be dynamically loaded here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact Modal -->
+    <div class="modal-overlay" id="contact-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Contact</h3>
+                <button class="modal-close" id="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-label">Email:</span>
+                        <span class="contact-value">shs@postproduction.lab</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Phone:</span>
+                        <span class="contact-value">+82 10-0000-0000</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Location:</span>
+                        <span class="contact-value">Seoul, South Korea</span>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" id="subject" name="subject" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" name="message" class="form-textarea" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Button -->
+    <button class="contact-btn" id="contact-btn">CONTACT</button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/portfolio.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
+
